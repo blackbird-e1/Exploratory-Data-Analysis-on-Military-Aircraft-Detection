@@ -1,0 +1,8 @@
+opencv-python
+matplotlib
+seaborn
+pandas
+plotly
+dask
+scikit-learn
+kaggle
